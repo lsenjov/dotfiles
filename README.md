@@ -16,7 +16,7 @@ The implementation follows the reviewed
 | `nvim` | `~/.config/nvim` |
 | `kitty` | `~/.config/kitty/kitty.conf`, `~/.config/kitty/current-theme.conf` |
 | `codex` | `~/.codex/AGENTS.md` |
-| `agents` | `~/.agents/skills/{grill-me,stepstep,explain-code-changes,code-review-skill,astra-frontend-design,linear-process-ai-issues}` |
+| `agents` | `~/.agents/skills/{grill-me,stepstep,explain-code-changes,code-review-skill,astra-frontend-design,linear-process-ai-issues,ste80-humanizer}` |
 
 `~/.config`, `~/.config/kitty`, `~/.codex`, and `~/.agents/skills` remain real directories. Only
 the paths in [`config/managed-paths.tsv`](config/managed-paths.tsv) may be
