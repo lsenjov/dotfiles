@@ -18,6 +18,9 @@ return {
         end,
       })
 
+      vim.lsp.config("clojure_lsp", {
+        root_markers = { "workspace.edn", "project.clj", "deps.edn", "build.boot", "shadow-cljs.edn", ".git", "bb.edn" },
+      })
       vim.lsp.enable("clojure_lsp")
       vim.lsp.enable("ruff")
       vim.lsp.enable("rust_analyzer")
