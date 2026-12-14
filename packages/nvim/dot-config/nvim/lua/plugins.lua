@@ -227,7 +227,7 @@ return {
     opts = {
       formatters = {
         zprint = {
-          command = "/home/logan/code/cubiko/cubiko-manage/bin/format/zprint",
+          command = "/home/logan/bin/zprint",
         },
       },
       formatters_by_ft = {
